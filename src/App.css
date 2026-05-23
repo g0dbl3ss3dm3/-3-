@@ -1,0 +1,37 @@
+/* Общие настройки страницы */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Основной блок приложения */
+.app {
+  padding: 20px;
+}
+
+/* Отдельные блоки страницы */
+.block {
+  margin-bottom: 20px;
+}
+
+/* Карточка путешествия */
+.card {
+  border: 1px solid black;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+/* Поля ввода, список стран и кнопки */
+input,
+select,
+button {
+  margin: 5px;
+  padding: 6px;
+  border: 1px solid black;
+  background: white;
+}
+
+/* Кнопка */
+button {
+  cursor: pointer;
+}
